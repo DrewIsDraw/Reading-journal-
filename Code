@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Reading Journal</title>
+
+    <style>
+        /* ---------- GENERAL ---------- */
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f6ff;
+            color: #243746;
+            margin: 0;
+        }
+
+        /* ---------- HEADER ---------- */
+
+        header {
+            background-color: #9ddcff;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #174a68;
+        }
+
+        header p {
+            color: #315f78;
+        }
+
+        /* ---------- MAIN ---------- */
+
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* ---------- CARDS ---------- */
+
+        section {
+            background-color: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px rgba(70, 150, 190, 0.15);
+        }
+
+        h2 {
+            color: #2078a5;
+        }
+
+        /* ---------- CURRENT BOOK ---------- */
+
+        .current-book {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .book-cover {
+            width: 130px;
+            height: 190px;
+            background-color: #b9e7ff;
+            border-radius: 8px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #24749b;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .book-info {
+            flex: 1;
+        }
+
+        /* ---------- PROGRESS BAR ---------- */
+
+        .progress-container {
+            background-color: #dceff8;
+            border-radius: 20px;
+            height: 20px;
+            overflow: hidden;
+        }
+
+        .progress {
+            background-color: #54b9e8;
+            width: 45%;
+            height: 100%;
+        }
+
+        /* ---------- BOOK LIST ---------- */
+
+        .book {
+            border-bottom: 1px solid #d9edf7;
+            padding: 15px 0;
+        }
+
+        .book:last-child {
+            border-bottom: none;
+        }
+
+        .stars {
+            color: #f4b942;
+        }
+
+        /* ---------- FORM ---------- */
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            box-sizing: border-box;
+
+            padding: 12px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+
+            border: 1px solid #b8dceb;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: #54b9e8;
+            color: white;
+
+            border: none;
+            border-radius: 8px;
+
+            padding: 12px 20px;
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #329dce;
+        }
+
+        /* ---------- STATS ---------- */
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 30px;
+            font-weight: bold;
+            color: #2078a5;
+        }
+
+        /* ---------- FOOTER ---------- */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #52788c;
+        }
+
+        /* ---------- MOBILE ---------- */
+
+        @media (max-width: 600px) {
+
+            .current-book {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>📚 My Reading Journal</h1>
+
+        <p>
+            Keep track of your reading journey 🩵
+        </p>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- CURRENT BOOK -->
+
+        <section>
+
+            <h2>📖 Currently Reading</h2>
+
+            <div class="current-book">
+
+                <div class="book-cover">
+                    THE<br>
+                    HOBBIT
+                </div>
+
+                <div class="book-info">
+
+                    <h3>The Hobbit</h3>
+
+                    <p>By J.R.R. Tolkien</p>
+
+                    <p>📄 Page 137 of 310</p>
+
+                    <div class="progress-container">
+                        <div class="progress"></div>
+                    </div>
+
+                    <p>45% complete</p>
+
+                    <p>⭐ ⭐ ⭐ ⭐ ⭐</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- READING STATS -->
+
+        <section>
+
+            <h2>📊 My Reading Stats</h2>
+
+            <div class="stats">
+
+                <div>
+                    <div class="stat-number">12</div>
+                    <p>Books Read</p>
+                </div>
+
+                <div>
+                    <div class="stat-number">3,420</div>
+                    <p>Pages Read</p>
+                </div>
+
+                <div>
+                    <div class="stat-number">7 🔥</div>
+                    <p>Day Streak</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MY BOOKS -->
+
+        <section>
+
+            <h2>📚 My Books</h2>
+
+
+            <div class="book">
+
+                <h3>The Hobbit</h3>
+
+                <p>J.R.R. Tolkien</p>
+
+                <p>
+                    Status: 📖 Reading
+                </p>
+
+                <p class="stars">
+                    ⭐⭐⭐⭐⭐
+                </p>
+
+            </div>
+
+
+            <div class="book">
+
+                <h3>1984</h3>
+
+                <p>George Orwell</p>
+
+                <p>
+                    Status: ✅ Finished
+                </p>
+
+                <p class="stars">
+                    ⭐⭐⭐⭐
+                </p>
+
+            </div>
+
+
+            <div class="book">
+
+                <h3>Harry Potter</h3>
+
+                <p>J.K. Rowling</p>
+
+                <p>
+                    Status: 📚 Want to Read
+                </p>
+
+                <p class="stars">
+                    Not rated yet
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- READING GOAL -->
+
+        <section>
+
+            <h2>🎯 2026 Reading Goal</h2>
+
+            <p>
+                I've read <strong>12</strong> out of my goal of
+                <strong>20 books</strong>.
+            </p>
+
+            <div class="progress-container">
+
+                <div
+                    class="progress"
+                    style="width: 60%;">
+                </div>
+
+            </div>
+
+            <p>60% of your goal completed!</p>
+
+        </section>
+
+
+        <!-- ADD BOOK -->
+
+        <section>
+
+            <h2>➕ Add a Book</h2>
+
+            <form>
+
+                <label for="title">
+                    Book Title
+                </label>
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="e.g. The Little Prince"
+                >
+
+
+                <label for="author">
+                    Author
+                </label>
+
+                <input
+                    type="text"
+                    id="author"
+                    placeholder="e.g. Antoine de Saint-Exupéry"
+                >
+
+
+                <label for="status">
+                    Reading Status
+                </label>
+
+                <select id="status">
+
+                    <option>Want to Read</option>
+
+                    <option>Reading</option>
+
+                    <option>Finished</option>
+
+                </select>
+
+
+                <label for="rating">
+                    Rating
+                </label>
+
+                <select id="rating">
+
+                    <option>Not rated</option>
+
+                    <option>⭐</option>
+
+                    <option>⭐⭐</option>
+
+                    <option>⭐⭐⭐</option>
+
+                    <option>⭐⭐⭐⭐</option>
+
+                    <option>⭐⭐⭐⭐⭐</option>
+
+                </select>
+
+
+                <label for="notes">
+                    Notes
+                </label>
+
+                <textarea
+                    id="notes"
+                    placeholder="What did you think about the book?"
+                ></textarea>
+
+
+                <label for="quote">
+                    Favorite Quote
+                </label>
+
+                <textarea
+                    id="quote"
+                    placeholder="Write your favorite quote here..."
+                ></textarea>
+
+
+                <button type="submit">
+                    Add Book 📚
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Made with 📚 + 🩵
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
